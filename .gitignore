@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+axxion_brief.html
+Monis_Malik_Axxion_Brief.pdf
